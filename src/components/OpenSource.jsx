@@ -17,14 +17,14 @@ export default function OpenSource() {
               </a>
               <span className="text-text-muted text-xs font-body">{entry.repo}</span>
             </div>
-            {entry.merged && (
+            {entry.originalPr && (
               <a
-                href={entry.merged}
+                href={entry.originalPr}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-text-muted text-xs font-body underline hover:text-accent transition-colors shrink-0"
               >
-                merged
+                original pr
               </a>
             )}
           </div>
