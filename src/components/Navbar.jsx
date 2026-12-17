@@ -24,13 +24,13 @@ export default function Navbar({ activeTab, onTabChange }) {
             type="button"
             onClick={() => onTabChange(tab)}
             aria-current={activeTab === tab ? 'page' : undefined}
-            className={`text-sm font-body transition-colors duration-150 ${
+            className={`text-sm font-body whitespace-nowrap transition-colors duration-150 ${
               activeTab === tab
                 ? 'text-accent'
                 : 'text-text-muted hover:text-text-primary'
             }`}
           >
-            {tab}
+            {tab.replace('-', ' ')}
           </button>
         ))}
       </nav>

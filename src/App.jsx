@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { motion } from 'framer-motion'
 import Navbar from './components/Navbar'
 import Projects from './components/Projects'
+import OpenSource from './components/OpenSource'
 import Writing from './components/Writing'
 import About from './components/About'
 import Footer from './components/Footer'
@@ -9,6 +10,7 @@ import { getSectionFromURL } from './utils/sections'
 
 const SECTION_COMPONENTS = {
   projects: Projects,
+  'open-source': OpenSource,
   writing: Writing,
   about: About,
 }
