@@ -16,7 +16,9 @@ export default function Projects() {
                   rel="noopener noreferrer"
                   className="block"
                 >
-                  <div className="relative h-48 sm:h-64 bg-surface overflow-hidden mb-3 rounded-2xl">
+                  <div className={`relative h-48 sm:h-64 bg-surface overflow-hidden mb-3 rounded-2xl ${
+                    project.thumbnailBorder ? 'border border-surface-2' : ''
+                  }`}>
                     {project.thumbnail && (
                       <img
                         src={project.thumbnail}
