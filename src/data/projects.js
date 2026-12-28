@@ -1,5 +1,32 @@
 export const projects = [
   {
+    id: 'civic-pulse',
+    title: 'Civic Pulse',
+    tagline: 'See which local groups are helping in your city.',
+    thumbnail: '/images/projects/civic-pulse.jpg',
+    demo: 'https://civic-pulse.fly.dev/',
+    demoLabel: 'live',
+    github: 'https://github.com/karen-788/civic-pulse',
+  },
+  {
+    id: 'second-chance',
+    title: 'Second Chance',
+    tagline: 'AI memory system that helps shelters assess animals.',
+    thumbnail: '/images/projects/second-chance.jpg',
+    demo: null,
+    demoLabel: null,
+    github: 'https://github.com/surbhit20/second-chance',
+  },
+  {
+    id: 'kubey',
+    title: 'Kubey',
+    tagline: 'Agentic RAG assistant for Kubernetes, Intel hardware and networking docs.',
+    thumbnail: '/images/projects/kubey.jpg',
+    demo: null,
+    demoLabel: null,
+    github: 'https://github.com/surbhit20/enterprise_rag',
+  },
+  {
     id: 'settle',
     title: 'Settle',
     tagline: 'Personalized ranking app for where to live in the Bay Area.',
