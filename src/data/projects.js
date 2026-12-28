@@ -3,7 +3,7 @@ export const projects = [
     id: 'civic-pulse',
     title: 'Civic Pulse',
     tagline: 'See which local groups are helping in your city.',
-    thumbnail: '/images/projects/civic-pulse.jpg',
+    thumbnail: '/images/projects/civic-pulse-logo.jpg',
     demo: 'https://civic-pulse.fly.dev/',
     demoLabel: 'live',
     github: 'https://github.com/karen-788/civic-pulse',
