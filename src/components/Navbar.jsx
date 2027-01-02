@@ -10,7 +10,7 @@ export default function Navbar({ activeTab, onTabChange }) {
         Software Engineer @ Easley Dunn Productions, Inc.
       </p>
       <a
-        href="/resume.pdf"
+        href="/resume.pdf?v=2"
         target="_blank"
         rel="noopener noreferrer"
         className="inline-block text-text-primary text-xs uppercase tracking-wide font-body underline mb-6"
